@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Shop Registration</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Pet Shop Registration</h2>
+        <form action="insert1.php" method="POST">
+            <div class="form-group">
+                <label for="petName">Pet Name:</label>
+                <input type="text" id="petName" name="petname" required>
+            </div>
+            <div class="form-group">
+                <label for="ownerName">Pet Owner Name:</label>
+                <input type="text" id="ownername" name="petownername" required>
+            </div>
+            <div class="form-group">
+                <label for="ownerUsername">Owner User ID:</label>
+                <input type="text" id="userid" name="userid" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="text" id="password" name="password" required>
+            </div>
+            <div class="form-group">
+                <label for="ownerPhone">Phone Number:</label>
+                <input type="text" id="Phoneno" name="phoneno" required>
+            </div>
+            <div class="form-group">
+                <label for="ownerEmail">Email ID:</label>
+                <input type="email" id="emailid" name="emailid" required>
+            </div>
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>

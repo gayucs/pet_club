@@ -1,0 +1,108 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-image: url('image6.jpg'); /* Add the path to your background image here */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 100;
+    margin: 0;
+    padding: 0;
+  }
+  .container {
+    max-width: 400px;
+    margin: 100px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.9); /* Slightly transparent background for readability */
+  }
+  .form-group {
+    margin-bottom: 20px;
+  }
+  label {
+    display: block;
+    font-weight: bold;
+  }
+  input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  input[type="submit"], .back-button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  input[type="submit"] {
+    background-color: #007bff;
+  }
+  input[type="submit"]:hover {
+    background-color: #0056b3;
+  }
+  .back-button {
+    background-color: #6c757d;
+  }
+  .back-button:hover {
+    background-color: #5a6268;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Admin Login</h2>
+  <form id="loginForm">
+    <div class="form-group">
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" required>
+    </div>
+    <div class="form-group">
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required>
+    </div>
+    <input type="submit" value="Login">
+  </form>
+  <button class="back-button" onclick="goBack()">GO BACK</button>
+</div>
+
+<script>
+  // Define valid credentials
+  const validUsername = "admin";
+  const validPassword = "password";
+
+  // Function to handle form submission
+  document.getElementById("loginForm").addEventListener("submit", function(event) {
+    event.preventDefault(); // Prevent default form submission
+
+    // Get input values
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
+
+    // Check if credentials are valid
+    if (username === validUsername && password === validPassword) {
+      // If valid, redirect to next page
+      window.location.href = "retrieve.php";
+    } else 
+      // If invalid, display error message
+      alert("Invalid username or password. Please try again.");
+    }
+  });
+
+  // Function to go back to a specific page
+  function goBack() {
+    window.location.href ="index.html"; // Replace with the desired URL
+  }
+</script>
+
+</body>
+</html>

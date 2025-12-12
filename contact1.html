@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f9f9f9;
+            font-family: Arial, sans-serif;
+            animation: backgroundColorChange 10s infinite;
+        }
+        @keyframes backgroundColorChange {
+            0% {
+                background-color: #f9f9f9;
+            }
+            25% {
+                background-color: #ffe0b3;
+            }
+            50% {
+                background-color: #ffb3b3;
+            }
+            75% {
+                background-color: #b3d1ff;
+            }
+            100% {
+                background-color: #f9f9f9;
+            }
+        }
+        .container {
+            text-align: center;
+        }
+        .checkmark {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            display: inline-block;
+            position: relative;
+            background: #4caf50;
+            transform: scale(0);
+            animation: popIn 0.5s forwards;
+        }
+        .checkmark::before {
+            content: "";
+            width: 20px;
+            height: 10px;
+            border: solid white;
+            border-width: 0 3px 3px 0;
+            display: inline-block;
+            position: absolute;
+            top: 14px;
+            left: 16px;
+            transform: rotate(45deg);
+        }
+        @keyframes popIn {
+            0% {
+                transform: scale(0);
+                opacity: 0;
+            }
+            80% {
+                transform: scale(1.2);
+                opacity: 1;
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+        h1 {
+            margin-top: 20px;
+            color: #333;
+        }
+        /* Style for the "GO BACK" button */
+        .goback-button {
+            padding: 10px 20px;
+            font-size: 16px;
+            color: #fff;
+            background-color: #5cb85c;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+        }
+        .goback-button:hover {
+            background-color: #4cae4c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="checkmark"></div>
+        <h1>Thank You for Your Submission!</h1>
+        <p>We will contact you soon.</p>
+        <!-- GO BACK button -->
+        <button class="goback-button" onclick="goBack()">GO BACK</button>
+    </div>
+
+    <script>
+        function goBack() {
+            window.location.href = 'index.html'; // Replace 'specific_page.html' with the URL of your specific page
+        }
+    </script>
+</body>
+</html>

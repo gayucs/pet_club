@@ -1,0 +1,71 @@
+body {
+    background-color: #ececec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    max-width: 400px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Pokemon Solid', sans-serif;
+    font-size: 36px;
+    color: #e6461a;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    font-family: 'Pokemon Solid', sans-serif;
+    font-size: 20px;
+    color: #333;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #e6461a;
+    background-color: transparent;
+    font-family: 'Pokemon Solid', sans-serif;
+    font-size: 18px;
+    color: #333;
+    margin-top: 10px;
+    transition: border-bottom-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-bottom-color: #4d4dff;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #4d4dff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Pokemon Solid', sans-serif;
+    font-size: 20px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #3b3bff;
+}
